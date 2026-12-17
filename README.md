@@ -2,12 +2,20 @@
 
 # Hi, I'm Syed Shariq Zahid 👋
 
-### AI / Python Developer | Computer Science Student | Building Practical Intelligent Systems
+### AI Engineer in Progress | Python Developer | Computer Science Student
 
-I enjoy turning ideas into useful software — especially in **Artificial Intelligence, Generative AI, Retrieval-Augmented Generation (RAG), Computer Vision, and automation**.
+**Building intelligent systems with AI, automation, and software engineering.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-SyedShariq--02-181717?style=for-the-badge&logo=github)](https://github.com/SyedShariq-02)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed%20Shariq%20Zahid-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/syed-shariq-zahid-290367315/)
+<p>
+  <a href="https://github.com/SyedShariq-02">
+    <img src="https://img.shields.io/badge/GitHub-SyedShariq--02-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/syed-shariq-zahid-290367315/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Generative+AI;Retrieval-Augmented+Generation+(RAG);Python+%7C+FastAPI+%7C+Computer+Vision;Turning+ideas+into+working+projects" alt="Typing SVG">
 
 </div>
 
@@ -15,122 +23,96 @@ I enjoy turning ideas into useful software — especially in **Artificial Intell
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science student at **Superior University, Pakistan**.
-- 🤖 Interested in building AI-powered applications and intelligent automation tools.
-- 🧠 Exploring **Generative AI, LLM applications, RAG pipelines, NLP, and Computer Vision**.
-- 🛠️ I enjoy working on end-to-end projects — from problem-solving and backend development to user interfaces and deployment.
-- 🌱 Always learning, experimenting, and improving my development skills.
+I'm a Computer Science student at **Superior University, Pakistan**, interested in developing practical software and AI-powered applications.
 
-## 🧰 Tech Stack & Tools
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### AI, Machine Learning & Data
-![Generative AI](https://img.shields.io/badge/Generative%20AI-8E44AD?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-6C3483?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-2E86C1?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-117A65?style=flat-square)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0B7285?style=flat-square)
-![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-FFB000?style=flat-square)
-
-### Frameworks, Libraries & Tools
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=flat-square)
-![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+- 🤖 Focused on **Generative AI, LLM applications, and RAG systems**.
+- 🧠 Exploring **Computer Vision, NLP, and intelligent automation**.
+- 🐍 Building projects primarily with **Python** and modern development tools.
+- 🔍 Interested in system design, backend development, and real-world problem solving.
+- 🌱 Continuously learning by building, testing, and improving projects.
 
 ---
 
-## 🚀 Featured Projects
+## 🧪 Featured Engineering Projects
 
-### 1. [RAG Intelligence Hub](https://github.com/SyedShariq-02/Production-grade-Retrieval-Augmented-Generation-RAG-system)
-A production-oriented document question-answering system designed to retrieve relevant information and generate grounded responses.
-- Hybrid retrieval using **FAISS and BM25**.
-- Semantic embeddings with **SentenceTransformers**.
-- Reciprocal Rank Fusion and **CrossEncoder** re-ranking.
-- FastAPI backend, dashboard, citation grounding, and security guardrails.
-- Docker-based setup and RAG evaluation support.
-
-**Technologies:** Python, FastAPI, FAISS, BM25, SentenceTransformers, CrossEncoder, Docker.
-
-### 2. [AI Meeting Intelligence System](https://github.com/SyedShariq-02/AI-Meeting-Intelligence-System)
-An AI workflow that turns meeting recordings into structured notes and actionable insights.
-- Transcribes audio locally using **OpenAI Whisper**.
-- Optional speaker diarization.
-- Uses OpenRouter language models for summaries and action items.
-- Exports structured Markdown reports.
-
-**Technologies:** Python, Whisper, OpenRouter, pyannote.audio.
-
-### 3. [LegalMind — RAG Legal Chatbot](https://github.com/SyedShariq-02/legalmind-rag-chatbot)
-A document-grounded legal assistant that answers questions using a private legal document collection.
-- Retrieves relevant document passages before generating responses.
-- Provides citation-backed answers.
-- Includes multi-turn chat support and a Streamlit interface.
-
-**Technologies:** Python, RAG, FAISS, Streamlit, LLMs.
-
-### 4. [Autonomous Drone Simulation](https://github.com/SyedShariq-02/A-real-time-3D-autonomous-drone-simulation)
-A real-time 3D simulation exploring autonomous flight, navigation, and obstacle avoidance.
-- Procedurally generated city and forest environments.
-- Frontier-based exploration and coverage mapping.
-- Multiple mission modes, delivery tasks, and dynamic lighting.
-- Interactive 3D visualization and live HUD.
-
-**Technologies:** Python, Pygame, OpenGL, path planning.
-
-### 5. [Driver Attention System](https://github.com/SyedShariq-02/Driver-Attention-System-DAS-)
-A computer-vision application that monitors driver attention through a webcam.
-- Detects signs of drowsiness and distraction.
-- Monitors eye closure, head position, and gaze direction.
-- Provides audio and voice alerts.
-
-**Technologies:** Python, Computer Vision, MediaPipe.
-
-### 6. [WhatsApp Automation Scheduler](https://github.com/SyedShariq-02/WhatsApp-Automation-Scheduler)
-A desktop GUI tool for scheduling WhatsApp messages and images.
-- Schedule text messages and image messages with captions.
-- Save scheduled jobs in JSON.
-- Browse local images and trigger scheduled sends.
-
-**Technologies:** Python, Tkinter, PyWhatKit, JSON.
+| Project | Architecture & Stack | Engineering Highlights | Repository |
+|---|---|---|---|
+| **RAG Intelligence Hub** | `Python` · `FastAPI` · `FAISS` · `BM25` · `SentenceTransformers` · `CrossEncoder` | Document intelligence system using hybrid retrieval, Reciprocal Rank Fusion, re-ranking, caching, and response guardrails. | [View Project](https://github.com/SyedShariq-02/Production-grade-Retrieval-Augmented-Generation-RAG-system) |
+| **AI Meeting Intelligence System** | `Python` · `Whisper` · `OpenRouter` · `Diarization` | Converts meeting recordings into transcripts, structured summaries, and actionable meeting notes. | [View Project](https://github.com/SyedShariq-02/AI-Meeting-Intelligence-System) |
+| **LegalMind — RAG Legal Chatbot** | `Python` · `Streamlit` · `FAISS` · `LLMs` | Document-grounded legal question-answering assistant designed to provide answers supported by retrieved legal content. | [View Project](https://github.com/SyedShariq-02/legalmind-rag-chatbot) |
+| **Autonomous Drone Simulation** | `Python` · `Pygame` · `OpenGL` · `Path Planning` | 3D drone simulation exploring autonomous navigation, obstacle avoidance, exploration, and mission-based behavior. | [View Project](https://github.com/SyedShariq-02/A-real-time-3D-autonomous-drone-simulation) |
+| **Driver Attention System** | `Python` · `Computer Vision` · `MediaPipe` | Webcam-based driver monitoring concept for identifying drowsiness and distraction and issuing alerts. | [View Project](https://github.com/SyedShariq-02/Driver-Attention-System-DAS-) |
+| **WhatsApp Automation Scheduler** | `Python` · `Tkinter` · `PyWhatKit` · `JSON` | Desktop utility for scheduling WhatsApp text and image messages through a graphical interface. | [View Project](https://github.com/SyedShariq-02/WhatsApp-Automation-Scheduler) |
 
 ---
 
-## 📊 GitHub Stats
+## ⚙️ Technologies & Tools
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SyedShariq-02&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SyedShariq-02&layout=compact&theme=tokyonight&hide_border=true)
+### Languages
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,php,mysql" alt="Languages">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SyedShariq-02&theme=tokyonight&hide_border=true)
+### AI / Machine Learning
+<img src="https://img.shields.io/badge/Generative%20AI-8E44AD?style=for-the-badge" alt="Generative AI">
+<img src="https://img.shields.io/badge/RAG-6C3483?style=for-the-badge" alt="RAG">
+<img src="https://img.shields.io/badge/Computer%20Vision-2874A6?style=for-the-badge" alt="Computer Vision">
+<img src="https://img.shields.io/badge/NLP-117A65?style=for-the-badge" alt="NLP">
+<img src="https://img.shields.io/badge/FAISS-0B7285?style=for-the-badge" alt="FAISS">
+<img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" alt="Whisper">
+
+### Frameworks & Developer Tools
+<img src="https://skillicons.dev/icons?i=fastapi,streamlit,docker,git,github,vscode,androidstudio" alt="Frameworks and tools">
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+## 📈 GitHub Analytics
 
-I'm open to connecting with developers, learning from the community, and collaborating on interesting software and AI projects.
+<div align="center">
 
-- **GitHub:** [@SyedShariq-02](https://github.com/SyedShariq-02)
-- **LinkedIn:** [Syed Shariq Zahid](https://www.linkedin.com/in/syed-shariq-zahid-290367315/)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SyedShariq-02&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedShariq-02&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SyedShariq-02&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<!-- The snake animation is generated by the GitHub Actions workflow described below. -->
+<img src="https://raw.githubusercontent.com/SyedShariq-02/SyedShariq-02/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation">
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/SyedShariq-02">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub">
+</a>
+<a href="https://www.linkedin.com/in/syed-shariq-zahid-290367315/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+</a>
+
+**Open to learning, collaboration, and building meaningful technology.**
+
+</div>
 
 ---
 
 <div align="center">
 
-### “Build, learn, experiment, and keep improving.” 🚀
+*"Build with curiosity. Learn by creating. Improve with every iteration."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=SyedShariq-02&style=flat-square&color=blue)
+<img src="https://komarev.com/ghpvc/?username=SyedShariq-02&style=flat-square&color=blue" alt="Profile views">
 
 </div>
